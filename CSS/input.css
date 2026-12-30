@@ -1,0 +1,11 @@
+@layer theme, base, layout, components, utilities;
+@import "tailwindcss";
+@source "../index.html";
+@source "../JS";
+@theme {
+  --font-sans: "Commissioner", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Afacad Flux", ui-sans-serif, system-ui, sans-serif;
+  --font-anton: "Anton", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Crimson Pro", ui-serif, Georgia, serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}

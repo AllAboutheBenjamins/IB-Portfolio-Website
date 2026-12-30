@@ -1,0 +1,118 @@
+@layer theme, base, layout, components, utilities;
+
+/* Afacad Flux (400, 500, 600, 700) */
+@font-face {
+  font-family: "Afacad Flux";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../vendor/fonts/afacad-flux-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Afacad Flux";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../vendor/fonts/afacad-flux-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Afacad Flux";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../vendor/fonts/afacad-flux-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Afacad Flux";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../vendor/fonts/afacad-flux-latin-700-normal.woff2") format("woff2");
+}
+
+/* Anton (400) */
+@font-face {
+  font-family: "Anton";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../vendor/fonts/anton-latin-400-normal.woff2") format("woff2");
+}
+
+/* Commissioner (400, 500, 600) */
+@font-face {
+  font-family: "Commissioner";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../vendor/fonts/commissioner-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Commissioner";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../vendor/fonts/commissioner-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Commissioner";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../vendor/fonts/commissioner-latin-600-normal.woff2") format("woff2");
+}
+
+/* Crimson Pro (400, 500, 600) */
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../vendor/fonts/crimson-pro-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../vendor/fonts/crimson-pro-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../vendor/fonts/crimson-pro-latin-600-normal.woff2") format("woff2");
+}
+
+/* Source Code Pro (400, 500, 600) */
+@font-face {
+  font-family: "Source Code Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../vendor/fonts/source-code-pro-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Code Pro";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../vendor/fonts/source-code-pro-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Code Pro";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../vendor/fonts/source-code-pro-latin-600-normal.woff2") format("woff2");
+}
